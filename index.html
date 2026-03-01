@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Loop Assignment</title>
+</head>
+<body>
+
+    <h1>JavaScript Loop Assignment</h1>
+    <div id="output"></div>
+
+    <script>
+        // Reference to output div
+        let outputDiv = document.getElementById("output");
+
+        // ==============================
+        // 1. FOR LOOP (0–10 Odd/Even)
+        // ==============================
+        outputDiv.innerHTML += "<h2>For Loop Results:</h2>";
+
+        for (let count = 0; count <= 10; count++) {
+            if (count % 2 === 0) {
+                outputDiv.innerHTML += "Count " + count + " is even<br>";
+            } else {
+                outputDiv.innerHTML += "Count " + count + " is odd<br>";
+            }
+        }
+
+        // ==============================
+        // 2. DO WHILE LOOP
+        // ==============================
+        outputDiv.innerHTML += "<h2>Do While Loop Results:</h2>";
+
+        let myNum = prompt("Enter a number between 5 and 20:");
+        myNum = parseInt(myNum);
+
+        let counter = 1;
+
+        do {
+            outputDiv.innerHTML += "Counter: " + counter + "<br>";
+            counter++;
+        } while (counter <= myNum);
+
+        // ==============================
+        // 3. ARRAY + forEach()
+        // ==============================
+        outputDiv.innerHTML += "<h2>Subjects List:</h2>";
+
+        let subjects = [
+            "Accounting",
+            "Algebra",
+            "Programming",
+            "Art",
+            "Data Analytics"
+        ];
+
+        subjects.forEach(function(subject) {
+            outputDiv.innerHTML += subject + "<br>";
+        });
+
+        // ==============================
+        // 4. ARRAY COMMA SEPARATED
+        // ==============================
+        outputDiv.innerHTML += "<h2>Subjects (Comma Separated):</h2>";
+        outputDiv.innerHTML += subjects.join(", ");
+
+    </script>
+
+</body>
+</html>
